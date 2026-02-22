@@ -6,6 +6,8 @@ This code is under development and is a prototype.
 
 The idea came about after my friend, while playing his favorite game, told me that it would be cool if there was something that could level up on its own in the game. And I, as a good friend, offered to make his wish come true using machine learning.
 
+![](./screenshot.jpg)
+
 ## Setup
 1. Install dependencies:
    `pip install -r requirements.txt`
